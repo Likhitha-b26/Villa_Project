@@ -1,0 +1,566 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  font-family: arial;
+}
+html,
+body {
+  overflow-x: hidden;
+}
+/* header  */
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 100px;
+  background-color: white;
+}
+.details {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.mail {
+  display: flex;
+  justify-content: space-between;
+}
+.mail ion-icon {
+  font-size: 22px;
+  color: orangered;
+}
+.mail p {
+  padding-left: 10px;
+}
+.loc {
+  display: flex;
+  justify-content: space-between;
+  padding-left: 60px;
+}
+.loc ion-icon {
+  font-size: 22px;
+  color: #ff6b00;
+}
+.loc p {
+  padding-left: 10px;
+}
+.icon {
+  padding-left: 10px;
+  opacity: 20%;
+  font-size: 23px;
+}
+.icon:hover {
+  color: rgb(246, 68, 4);
+  opacity: 100%;
+}
+/* header end  */
+
+/* nav start  */
+.nav-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 100px;
+  background-color: rgba(180, 185, 153, 0.093);
+}
+.nav-bar div h1 {
+  font-size: 30px;
+}
+.menu {
+  display: flex;
+  gap: 60px;
+  margin-left: 45px;
+  position: relative;
+  left: 200px;
+  top: 10px;
+}
+.menu a {
+  text-decoration: none;
+  color: black;
+}
+.menu a:hover {
+  color: orangered;
+}
+.nav-bar div button {
+  width: 160px;
+  background-color: black;
+  color: white;
+  padding: 5px 0px;
+  border-radius: 20px;
+}
+.nav-bar div button:hover {
+  color: orangered;
+}
+/* nav end */
+/* banner start */
+.location-badge {
+  background-color: white;
+  color: black;
+  padding: 10px;
+  border-radius: 3px;
+}
+.highlight {
+  color: orangered;
+}
+.banner-title {
+  font-weight: 700;
+  font-size: 55px;
+  margin-top: 40px;
+  color: white;
+}
+.custom-caption {
+  position: relative;
+  top: 180px;
+  padding-left: 110px;
+}
+
+.banner {
+  background-image: url(./images/page-heading-bg.jpg);
+  padding: 100px;
+  text-align: center;
+}
+/* banner end */
+
+/* featured start */
+.featured {
+  display: flex;
+  gap: 40px;
+  margin: 150px;
+  margin-bottom: 100px;
+}
+.featured-icon {
+  position: absolute;
+  bottom: -45px;
+  left: -45px;
+  width: 90px;
+  height: 90px;
+  background: orangered;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.featured-content {
+  width: 450px;
+}
+.featured-content p {
+  color: orangered;
+  font-size: 15px;
+}
+.accordion {
+  border-radius: 10px;
+  margin-top: 60px;
+}
+.accordion-button::after {
+  display: none;
+}
+.featured-info {
+  background-color: rgb(244, 245, 249);
+  width: 300px;
+  padding: 0px 30px;
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+.info {
+  display: flex;
+  padding: 30px 5px;
+  gap: 15px;
+  border-bottom: 1px solid rgb(228, 217, 217);
+}
+.info span {
+  color: rgb(151, 147, 147);
+}
+.info:last-child {
+  border-bottom: none;
+}
+/* featured end */
+
+/* video */
+.bg-img {
+  background-image: url(./images/video-bg.jpg);
+
+  background-repeat: no-repeat;
+}
+.video-content {
+  position: relative;
+  top: 100px;
+}
+.video-content p {
+  color: orangered;
+  font-weight: bold;
+  text-align: center;
+}
+.video-content h1 {
+  text-align: center;
+  color: white;
+}
+.video {
+  position: relative;
+  height: 97vh;
+}
+.video img {
+  position: relative;
+  top: 25%;
+  left: 16%;
+  border-radius: 10px;
+}
+.play-btn {
+  position: absolute;
+  top: 55%;
+  left: 49%;
+  font-size: 50px;
+  background-color: orangered;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  opacity: 50%;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.video-card {
+  display: flex;
+  justify-content: space-evenly;
+}
+.card {
+  position: relative;
+  width: 200px;
+  margin: 30px 0px;
+}
+.card span {
+  height: 40px;
+  width: 40px;
+  border-radius: 50%;
+  background-color: orangered;
+  position: absolute;
+  top: -20px;
+  right: -20px;
+}
+.card-content {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  background-color: rgb(248, 203, 187);
+  border-radius: 5px;
+}
+.card-content h2 {
+  font-weight: bold;
+  color: orangered;
+}
+.card-content p {
+  font-size: 15px;
+  padding-top: 10px;
+}
+/* video end */
+
+/* best deal */
+.best-deal {
+  background-color: rgb(244, 245, 247);
+  padding: 150px;
+  margin-top: 50px;
+}
+.top {
+  display: flex;
+  justify-content: space-between;
+}
+.left p {
+  color: orangered;
+  font-size: 15px;
+  font-weight: bold;
+}
+.right {
+  display: flex;
+  gap: 20px;
+  align-items: end;
+}
+.right button {
+  width: 130px;
+  height: 40px;
+  background-color: black;
+  color: white;
+  font-size: 15px;
+  border-radius: 3px;
+}
+.right button:hover {
+  background-color: orangered;
+  border: none;
+}
+.btns {
+  padding-top: 100px;
+  position: relative;
+  left: 30%;
+  margin-bottom: -6                                           0px;
+}
+.bottom {
+  display: flex;
+  gap: 50px;
+  padding-top: 50px;
+}
+.left-info {
+  width: 800px;
+  height: 400px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  padding: 10px;
+}
+.left-info p {
+  color: gray;
+}
+.house-info {
+  display: flex;
+  justify-content: space-between;
+  height: 80px;
+  padding: 20px;
+  border-bottom: 1px solid rgb(229, 226, 226);
+}
+.house-info:last-child {
+  border-bottom: none;
+}
+.bottom div img {
+  height: 450px;
+}
+.right-info {
+  width: 800px;
+  height: 450px;
+}
+.right-info p {
+  padding-top: 30px;
+}
+.bottom button {
+  width: 160px;
+  background-color: black;
+  color: white;
+  padding: 5px 0px;
+  border-radius: 20px;
+}
+.bottom button:hover {
+  color: orangered;
+}
+/* best deal end */
+
+/* property cards */
+.properties {
+  margin: 100px;
+}
+.property-content {
+  text-align: center;
+}
+.property-content p {
+  color: orangered;
+  font-weight: bold;
+}
+.property-card {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+.property-card .card {
+  background-color: rgb(248, 248, 250);
+  width: 100%;
+  max-width: 400px;
+  padding: 25px;
+}
+.img {
+  border-radius: 5px;
+}
+.card-details {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 20px;
+}
+.card-details button {
+  background-color: rgb(248, 203, 187);
+  border: none;
+  border-radius: 5px;
+  width: 110px;
+  height: 30px;
+}
+.card-details h5 {
+  color: orangered;
+}
+.property-card .card-info {
+  display: flex;
+  gap: 20px;
+}
+.property-card h5 {
+  padding-bottom: 20px;
+}
+.btn button {
+  width: 160px;
+  background-color: black;
+  color: white;
+  padding: 5px 0px;
+  border-radius: 20px;
+}
+.btn button:hover {
+  color: orangered;
+}
+/* property card end */
+
+/* map start */
+.contactus {
+  background-image: url(./images/contact-bg.jpg);
+  background-repeat: no-repeat;
+  margin-bottom: 40px;
+}
+.contact-content {
+  text-align: center;
+  padding-top: 100px;
+}
+.contact-content p {
+  color: orangered;
+}
+.contact-content h1 {
+  color: white;
+}
+.contact-info {
+  display: flex;
+  gap: 50px;
+  padding: 100px 0px;
+  justify-content: center;
+}
+.contact-infos {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 50px;
+}
+.contact img {
+  width: 50px;
+  height: 40px;
+}
+.contact-details {
+  padding-top: 20px;
+  position: relative;
+  left: -40px;
+}
+.contact-details p {
+  font-size: 12px;
+  color: rgb(139, 131, 131);
+}
+.contact {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  box-shadow: 0 0 10px 5px rgb(181, 179, 179);
+  width: 280px;
+  border-radius: 10px;
+}
+.form {
+  background-color: white;
+  width: 400px;
+  border-radius: 5px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+.form form {
+  padding: 20px;
+}
+.form form div input {
+  width: 100%;
+  padding: 5px 10px;
+  border-radius: 30px;
+  border: none;
+  background-color: rgb(240, 238, 238);
+}
+.form form div label {
+  padding-top: 8px;
+  padding-bottom: 15px;
+}
+.form div textarea {
+  width: 100%;
+  height: 120px;
+  border-radius: 10px;
+  background-color: rgb(240, 238, 238);
+  border: none;
+  padding: 5px 10px;
+}
+.form form button {
+  width: 160px;
+  background-color: black;
+  color: white;
+  padding: 5px 0px;
+  border-radius: 20px;
+}
+.form form button:hover {
+  color: orangered;
+}
+/* map end */
+
+/* footer start */
+.footer {
+  text-align: center;
+  color: white;
+  background-color: black;
+  font-size: 10px;
+  padding: 30px;
+}
+/* footer end */
+
+.circle {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding-bottom: 100px;
+}
+.circle div h4 {
+  width: 40px;
+  height: 40px;
+  background-color: black;
+  border-radius: 50%;
+  color: white;
+  text-align: center;
+  padding-top: 6px;
+}
+.circle div h4:hover {
+  background-color: orangered;
+}
+.property {
+  margin: 30px;
+}
+
+.information {
+  display: flex;
+  gap: 100px;
+  padding: 100px 180px;
+}
+.info-content {
+  width: 700px;
+}
+.info-content h6 {
+  color: orangered;
+  font-size: 15px;
+  padding-bottom: 10px;
+}
+.info1 {
+  margin-top: 50px;
+}
+.info2 {
+  margin-top: 30px;
+}
+.map-img1 iframe {
+  padding: 0px 90px;
+  border-radius: 30px;
+  margin-bottom: 110px;
+}
+
+.single-property {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 100px;
+}
+.featured-details{
+  width: 900px;
+  margin-left: 65px;
+  padding: 20px;
+}
+.featured-details h3{
+  margin-top: 30px;
+  margin-bottom: 45px;
+}
+.featured-details div p{
+  margin-top: 45px;
+  margin-bottom: 70px;
+}
+.bestdeal1{
+  margin-top: 100px;
+}
